@@ -1,0 +1,9 @@
+<h1>Passing Data From Parent to Child Component</h1>
+
+<app-user [user]="selectedUser.value" city="DG KHAN"></app-user>
+
+<select #selectedUser (change)="onuserChange(selectedUser.value)"  >
+    <option value="Khanh">Khanh</option>
+    <option value="Linh">Linh</option>
+    <option value="An">An</option>
+</select>
